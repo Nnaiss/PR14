@@ -29,5 +29,23 @@ namespace PR14
         {
             MessageBox.Show("Привет человек");
         }
+        private void coin(object sender, RoutedEventArgs e)
+        {
+            Random random = new Random();
+            int coin = random.Next(1, 3);
+
+            if (coin == 1)
+            {
+                MessageBox.Show("Орел!");
+
+            }
+            else
+            {
+                MessageBox.Show("Решка!");
+
+            }
+
+
+        }
     }
 }
